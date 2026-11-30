@@ -45,6 +45,10 @@ no matter if the basic usage is free or you only have ads or such.
 (web: [`macmdviewer.com`](https://macmdviewer.com)) ($19.99 one-time) - Native macOS Markdown viewer in SwiftUI — read-only, pairs with your editor of choice. Renders GitHub Flavored Markdown via WKWebView, with Mermaid diagrams, syntax highlighting for 190+ languages, and a QuickLook extension (press Space on any `.md` file in Finder). Live file reload (~50ms refresh after disk write) makes it well-suited for previewing files written by AI agents like Claude Code, Cursor, or Copilot. 2 MB binary, native Apple Silicon, no Electron. macOS 14+.
 
 
+**MarkRead**
+(web: [`markread.cn`](https://markread.cn/en/)) — Native, read-only Markdown reader for Mac, iPhone and iPad; free with optional Pro. Pages lays documents out in 1–4 columns, with Stack and Scroll modes, vertical typography, and export in ten formats including PDF, Word and ePub. Available on the [App Store](https://apps.apple.com/us/app/markread-markdown-reader/id6803164224?platform=mac).
+
+
 **MarkViewer** 
 (web: [`markviewer.com`](https://markviewer.com), download @ github [`SeungbinBaik/markviewer-releases`](https://github.com/SeungbinBaik/markviewer-releases)) - 
 Native macOS Markdown viewer and editor built with Tauri 2 (Rust + TypeScript). Browse any folder of Markdown files with tab-based navigation, auto-generated table of contents, syntax highlighting, Mermaid diagrams, GFM task lists, and footnotes. Switch into edit mode for in-place authoring with live preview, plus optional bring-your-own-key AI assistance for editing.
