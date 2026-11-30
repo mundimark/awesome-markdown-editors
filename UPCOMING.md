@@ -16,7 +16,7 @@ A simple yet powerful Markdown-based note-taking app with WYSIWYG editing and lo
 
 **Lydie**
 (web: [`app.lydie.co`](https://app.lydie.co), open source @ github [`lydiehq/lydie`](https://github.com/lydiehq/lydie)) -
-Writing app that works on a folder of plain Markdown files, with a Notion-style block editor (/ menu, drag and drop), [[wiki links]] with backlinks, and databases shown as tables, boards and calendars. Opens an Obsidian vault in place; local mode needs no account. Runs in the browser and as a Mac app; an optional hosted cloud adds sync and real-time collaboration. AGPL-3.0 licensed, in alpha.
+Writing app that works on a folder of plain Markdown files, with a Notion-style block editor (/ menu, drag and drop), [[wiki links]] with backlinks, and databases shown as tables, boards and calendars. Opens an Obsidian vault in place; local mode needs no account. Runs in the browser and as a Mac app; an optional hosted cloud adds sync and real-time collaboration. AGPL-3.0 licensed.
 
 
 **markupmarkdown**
