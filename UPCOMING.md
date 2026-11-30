@@ -14,6 +14,11 @@ for Linux, Apple OS X, Microsoft Windows, the World Wide Web and more.
 A simple yet powerful Markdown-based note-taking app with WYSIWYG editing and local-first storage.
 
 
+**Lydie**
+(web: [`app.lydie.co`](https://app.lydie.co), open source @ github [`lydiehq/lydie`](https://github.com/lydiehq/lydie)) -
+Writing app that works on a folder of plain Markdown files, with a Notion-style block editor (/ menu, drag and drop), [[wiki links]] with backlinks, and databases shown as tables, boards and calendars. Opens an Obsidian vault in place; local mode needs no account. Runs in the browser and as a Mac app; an optional hosted cloud adds sync and real-time collaboration. AGPL-3.0 licensed, in alpha.
+
+
 **markupmarkdown**
 (web: [`mumd.metavert.io`](https://mumd.metavert.io), open source @ github [`jonradoff/markupmarkdown`](https://github.com/jonradoff/markupmarkdown)) -
 "Google Docs for Markdown" — collaborative editor and review tool for Markdown files: anchored comment threads on any text selection, suggested changes with one-click apply, review states (approve / request changes), document checks, and GitHub round-trip (open any repo's `.md`, edit, push back as a PR). Includes an MCP server so AI agents can comment, suggest, and review through the same loop as humans. MIT licensed, built with Go + React.
