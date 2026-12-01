@@ -119,6 +119,9 @@ github: [`Cveinnt/LetsMarkdown.com`](https://github.com/Cveinnt/LetsMarkdown.com
 (web: [`taskade.com`](https://taskade.com),
  github: [`taskade/taskade`](https://github.com/taskade/taskade)) - Collaborative workspace with a built-in Markdown editor, real-time collaboration, AI writing assistance, and structured task management. Supports multiple views including lists, boards, and mind maps.
 
+**CodeShack Markdown Editor**
+(web: [`codeshack.io/markdown-editor`](https://codeshack.io/markdown-editor/)) - Free live Markdown editor with a formatting toolbar, GFM tables and task lists, syntax-highlighted code, sync scrolling, and one-click copy or download.
+
 ## WYSIWYG Markdown Editors for Integration in Web Apps
 
 Editors designed to be used by developers for use in websites and web apps.
