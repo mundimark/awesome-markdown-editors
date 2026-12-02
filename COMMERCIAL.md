@@ -27,6 +27,10 @@ no matter if the basic usage is free or you only have ads or such.
 (web: [`md0.io`](https://md0.io)) - Free suite of online Markdown tools. Includes a live editor with split-pane preview, WYSIWYG editor, table editor, and a full set of converters (Markdown to HTML, PDF, DOCX, CSV, Excel), generators (table, README, TOC), and a formatter. No login required for any tool.
 
 
+**Vedacta Markdown to Word / PDF**
+(web: [`vedacta.com/markdown-to-word`](https://vedacta.com/markdown-to-word), [`vedacta.com/markdown-to-pdf`](https://vedacta.com/markdown-to-pdf)) - Free in-browser converter from Markdown and AI chat answers to editable Word files (supported equations become native Word equations) or PDF, with a preview first. Nothing is uploaded.
+
+
 ## Markdown CMS
 
 
