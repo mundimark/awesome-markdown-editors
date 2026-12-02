@@ -38,6 +38,11 @@ Open-source plugins for editing Markdown pipe tables inside JetBrains IDEs and N
 Features include table alignment, row and column operations, sorting, width fitting, CSV/TSV conversion,
 escaped pipe handling, Unicode/CJK width support, release ZIPs, tests, and CI.
 
+**Quoll**
+(VS Code Marketplace: [`mtskf.quoll`](https://marketplace.visualstudio.com/items?itemName=mtskf.quoll),
+ open source @ github [`mtskf/quoll`](https://github.com/mtskf/quoll)) -
+Obsidian-style live-preview Markdown editor for VS Code, in the editor tab; the raw Markdown stays the only source of truth. MIT licensed.
+
 ### Universal
 
 **Binderus** 
