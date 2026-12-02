@@ -40,6 +40,10 @@ escaped pipe handling, Unicode/CJK width support, release ZIPs, tests, and CI.
 
 ### Universal
 
+**Arf**
+(web: [`tunabirgun.com/arf`](https://tunabirgun.com/arf), open source @ github [`tunabirgun/arf`](https://github.com/tunabirgun/arf)) -
+A quiet place for linked thoughts: a local-first desktop Markdown notebook for research and writing. Notes are plain .md files in a folder you choose, with no account and no server. Wikilinks that survive renames, backlinks with their context, a knowledge graph, KaTeX math and code, and a PDF and EPUB reader beside the note for quoting with citations. Optional related-note suggestions run on the device. MIT licensed, built with Tauri 2 (Rust + Svelte). Works on Windows, macOS and Linux.
+
 **Binderus** 
 (web: [`binderus.com`](https://www.binderus.com), open source frontend @ github [`binderus/binderus`](https://github.com/binderus/binderus)) -
 Local-first note-taking app with Notion-style WYSIWYG editing for plain text and Markdown files, Obsidian-style philosophy for local files, a plugin system with AI/LLM plugin, custom themes, and optional encrypted vaults. No cloud, no account, no subscription. ~9 MB, built with Tauri + Rust, works on Windows, Mac, and Linux.
