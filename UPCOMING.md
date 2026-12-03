@@ -133,6 +133,11 @@ Open-source local-first Markdown outliner for macOS. Knopo stores notes as ordin
 Fast, local-first Markdown editor for macOS, built with Rust and Tauri (not Electron). Plain `.md` files on disk — no account, no telemetry, no lock-in. Ships an MCP server so your coding agent can open a file and rewrite one section at a time in place, keeping your cursor and scroll put, so you and your agent write in the same file without stepping on each other. Universal binary, signed and notarized; free.
 
 
+**dotPen**
+(web: [`dotpen.app`](https://dotpen.app), open source @ github [`dotbrainhq/dotpen`](https://github.com/dotbrainhq/dotpen)) -
+Free, native macOS Markdown reader built with Swift and SwiftUI, made for the plans, specs and handoff notes coding agents write. It watches your project folders and marks what changed since you last read a file, with no git needed. Select text to comment, then send your notes back to Claude Code, Codex or Cursor as one prompt. It renders GitHub Flavored Markdown, Mermaid, math and highlighted code, and it is MIT licensed.
+
+
 ## Markdown Mobile Editors
 
 ### Android
