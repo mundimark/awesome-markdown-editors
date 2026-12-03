@@ -185,6 +185,10 @@ KeenWrite simplifies using variables in documents. Variables are useful for char
 
 See the [tutorials]([https://www.youtube.com/watch?v=u_dFd6UhdV8](https://www.youtube.com/playlist?list=PLB-WIt1cZYLm1MMx2FBG9KWzPIoWZMKu_)) for details.
 
+[**Knovum**](https://github.com/madebyzan/knovum) (FREE, open source @ github [`madebyzan/knovum`](https://github.com/madebyzan/knovum))
+
+Knovum is a local-first AI knowledge workspace — connect what you know, create what's next. You write Markdown and drop the rest of the material beside it — PDFs, saved webpages, Office files, images, audio and video recordings — arranged in one space instead of a file tree. Connections are what the material is for. An answer quotes a passage and links back to the heading it came from, a PDF citation opens the original at the page with the passage highlighted, and a citation from a recording jumps to that moment in the playback. From the same material you create finished work — a document, an image, a subtitled video — exporting to DOCX, PDF, PPTX, HTML, Markdown or TXT, with transcription and search running offline once installed. macOS and Windows.
+
 [**Markpad**](https://markpad.sftwr.dev/) (FREE, open source)
 
 A Markdown equivalent to Notepad. A lightweight, performance-focused Markdown viewer and general text editor built with Tauri. It uses the Monaco editor engine to provide a native-feeling desktop experience with full support for GitHub formatting and LaTeX math. It's a fast and minimal application designed to be your default viewer for all `.md` files. Features real-time split view, syntax highlighting, Mermaid diagrams, command palette shortcuts and more. Available on macOS, Linux, and Windows.
