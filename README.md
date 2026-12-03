@@ -187,7 +187,7 @@ See the [tutorials]([https://www.youtube.com/watch?v=u_dFd6UhdV8](https://www.yo
 
 [**Knovum**](https://github.com/madebyzan/knovum) (FREE, open source @ github [`madebyzan/knovum`](https://github.com/madebyzan/knovum))
 
-Knovum is a local-first desktop workspace built around Markdown notes. You write Markdown and drop the rest of the material beside it — PDFs, saved webpages, Office files, images, audio and video recordings — arranged in one space instead of a file tree. The Markdown is what the citations hang off: an answer quotes a passage and links back to the heading it came from, a PDF citation opens the original at the page with the passage highlighted, and a citation from a recording jumps to that moment in the playback. Selected material exports to DOCX, PDF, PPTX, HTML, Markdown or TXT, and transcription and search work offline once installed. macOS and Windows.
+Knovum is a local-first AI knowledge workspace — connect what you know, create what's next. You write Markdown and drop the rest of the material beside it — PDFs, saved webpages, Office files, images, audio and video recordings — arranged in one space instead of a file tree. Connections are what the material is for: an answer quotes a passage and links back to the heading it came from, a PDF citation opens the original at the page with the passage highlighted, and a citation from a recording jumps to that moment in the playback. From the same material you create finished work — a document, an image, a subtitled video — exporting to DOCX, PDF, PPTX, HTML, Markdown or TXT, with transcription and search running offline once installed. macOS and Windows.
 
 [**Markpad**](https://markpad.sftwr.dev/) (FREE, open source)
 
