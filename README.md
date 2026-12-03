@@ -185,9 +185,9 @@ KeenWrite simplifies using variables in documents. Variables are useful for char
 
 See the [tutorials]([https://www.youtube.com/watch?v=u_dFd6UhdV8](https://www.youtube.com/playlist?list=PLB-WIt1cZYLm1MMx2FBG9KWzPIoWZMKu_)) for details.
 
-[**Knovum**](https://github.com/madebyzan/knovum) (FREE, source-available @ github [`madebyzan/knovum`](https://github.com/madebyzan/knovum))
+[**Knovum**](https://github.com/madebyzan/knovum) (FREE, open source @ github [`madebyzan/knovum`](https://github.com/madebyzan/knovum))
 
-Knovum is a local-first desktop AI knowledge workspace and Markdown editor built with Tauri 2 and Vue 3. Spread notes, PDFs, web captures, audio recordings, and media on an infinite spatial canvas. Features bidirectional JSON Canvas (.canvas) import/export, typed knowledge relations with health auditing, and 12 on-device AI capabilities including local Whisper speech-to-text. Available for macOS and Windows.
+Knovum is a local-first desktop workspace built around Markdown notes. You write Markdown and drop the rest of the material beside it — PDFs, saved webpages, Office files, images, audio and video recordings — arranged in one space instead of a file tree. The Markdown is what the citations hang off: an answer quotes a passage and links back to the heading it came from, a PDF citation opens the original at the page with the passage highlighted, and a citation from a recording jumps to that moment in the playback. Selected material exports to DOCX, PDF, PPTX, HTML, Markdown or TXT, and transcription and search work offline once installed. macOS and Windows.
 
 [**Markpad**](https://markpad.sftwr.dev/) (FREE, open source)
 
