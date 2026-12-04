@@ -26,6 +26,9 @@ no matter if the basic usage is free or you only have ads or such.
 **md0**
 (web: [`md0.io`](https://md0.io)) - Free suite of online Markdown tools. Includes a live editor with split-pane preview, WYSIWYG editor, table editor, and a full set of converters (Markdown to HTML, PDF, DOCX, CSV, Excel), generators (table, README, TOC), and a formatter. No login required for any tool.
 
+**Plainer**
+(web: [`plainer.app/try`](https://plainer.app/try)) - Browser-based Markdown editor with a free guest workspace. Import a `.md` file, edit it, and download the updated Markdown without creating an account.
+
 
 ## Markdown CMS
 
