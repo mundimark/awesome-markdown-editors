@@ -40,6 +40,10 @@ escaped pipe handling, Unicode/CJK width support, release ZIPs, tests, and CI.
 
 ### Universal
 
+**AutumnMark**
+(web: [`autumn-one.github.io/autumnmark`](https://autumn-one.github.io/autumnmark/), open source @ github [`Autumn-one/autumnmark`](https://github.com/Autumn-one/autumnmark)) -
+Open-source (MIT) cross-platform desktop Markdown editor for Windows, macOS (Apple Silicon), and Linux, evolved from MarkText. Embeds pasted screenshots, local/web images (with collapsed source chips and one-click conversion back to local files), and Excalidraw drawings directly into a single self-contained `.md` file — zero image host required. Features gracefully degrading extended syntax (`/tabs` content tabs, `/fold` collapsible blocks, enhanced code blocks with centered titles, highlighted lines, and drag-resizable persistent preview height), drag-resizable and sortable tables, KaTeX math, Mermaid/PlantUML diagrams, CJK emphasis compatibility, custom CSS Theme Studio, HTML/PDF export, an AI document sidebar, and a native Agent Skill bridge for external coding agents.
+
 **Binderus** 
 (web: [`binderus.com`](https://www.binderus.com), open source frontend @ github [`binderus/binderus`](https://github.com/binderus/binderus)) -
 Local-first note-taking app with Notion-style WYSIWYG editing for plain text and Markdown files, Obsidian-style philosophy for local files, a plugin system with AI/LLM plugin, custom themes, and optional encrypted vaults. No cloud, no account, no subscription. ~9 MB, built with Tauri + Rust, works on Windows, Mac, and Linux.
