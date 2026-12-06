@@ -27,6 +27,10 @@ no matter if the basic usage is free or you only have ads or such.
 (web: [`md0.io`](https://md0.io)) - Free suite of online Markdown tools. Includes a live editor with split-pane preview, WYSIWYG editor, table editor, and a full set of converters (Markdown to HTML, PDF, DOCX, CSV, Excel), generators (table, README, TOC), and a formatter. No login required for any tool.
 
 
+**Markdown Studio**
+(web: [`markdown.stocksense.uk`](https://markdown.stocksense.uk), Windows app @ [Microsoft Store](https://apps.microsoft.com/detail/9P1RMCQ795CP)) (free) - Free Markdown editor in the browser with Preview, Source and Visual (word-processor style) modes. Draws Mermaid diagrams from text and keeps them in one-click Word (.docx) and PDF export; imports Word (.docx) files as Markdown. No sign-up, and files stay on your computer (nothing is uploaded).
+
+
 ## Markdown CMS
 
 
