@@ -434,6 +434,10 @@ mxMarkEdit is a free software for Mac for writing texts and todo items in Markdo
 
 Free, open-source macOS editor with three-way merge for concurrent editing, auto-save, focus mode, git gutter markers, and PDF/HTML export. Built for workflows where multiple authors (including AI agents) edit the same files.
 
+**[Devot](https://devot.online)** (source-available @ github [`devot-notes/devot`](https://github.com/devot-notes/devot)) (30-day free trial, one-time license; free to build from source under FSL-1.1-MIT)
+
+Local-first Markdown notes app for macOS (15+, Apple Silicon & Intel) and iOS (TestFlight beta), built with Tauri and Rust. Notes live in a local SQLite database with live preview, offline search (including on-device semantic search and image OCR), end-to-end encrypted sync (iCloud or self-hosted relay), plugins, themes, a two-way Markdown folder mirror, and a built-in stdio MCP bridge for AI tools.
+
 ## Markdown Mobile Editors
 ### Android
 
