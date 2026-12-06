@@ -27,6 +27,10 @@ no matter if the basic usage is free or you only have ads or such.
 (web: [`md0.io`](https://md0.io)) - Free suite of online Markdown tools. Includes a live editor with split-pane preview, WYSIWYG editor, table editor, and a full set of converters (Markdown to HTML, PDF, DOCX, CSV, Excel), generators (table, README, TOC), and a formatter. No login required for any tool.
 
 
+**Markdown Studio**
+(web: [`markdown.stocksense.uk`](https://markdown.stocksense.uk/)) - Free Markdown editor with Mermaid diagrams drawn from text, Preview/Source/Visual (word-processor style) modes, CSV tables with encoding detection, and one-click export to Word (.docx) with diagrams embedded. Runs in the browser; files are never uploaded.
+
+
 ## Markdown CMS
 
 
