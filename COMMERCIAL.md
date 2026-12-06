@@ -26,6 +26,9 @@ no matter if the basic usage is free or you only have ads or such.
 **md0**
 (web: [`md0.io`](https://md0.io)) - Free suite of online Markdown tools. Includes a live editor with split-pane preview, WYSIWYG editor, table editor, and a full set of converters (Markdown to HTML, PDF, DOCX, CSV, Excel), generators (table, README, TOC), and a formatter. No login required for any tool.
 
+**PC Tools Online Markdown Editor**
+(web: [`pctoolsonline.com/tools/markdown-editor.html`](https://pctoolsonline.com/tools/markdown-editor.html)) - Free online Markdown editor with live preview, GitHub-flavored tables and task lists. Copy the Markdown or download it as a .md file. No account; the text stays in the browser. Ad-supported, closed source.
+
 
 ## Markdown CMS
 
