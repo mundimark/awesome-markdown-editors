@@ -123,21 +123,22 @@ github: [`Cveinnt/LetsMarkdown.com`](https://github.com/Cveinnt/LetsMarkdown.com
 
 Editors designed to be used by developers for use in websites and web apps.
 
-**Markdown Text Editor (Open Source)**: (web: [Markdown Editor](https://frutjam.com/plugins/markdown-editor) github: [nezanuha/markdown-text-editor](https://github.com/nezanuha/markdown-text-editor)) - A native `<textarea>` turns into an advanced Markdown editor while still functioning like a standard textarea, allowing developers to submit its content through a normal form, retrieve the Markdown value using JavaScript via `id`, `name`, or any selector, and set the value directly on the same textarea—automatically updating and synchronizing the content inside the editor. 
+**Markdown Text Editor** (web: [`frutjam.com/plugins/markdown-editor`](https://frutjam.com/plugins/markdown-editor), github: [`nezanuha/markdown-text-editor`](https://github.com/nezanuha/markdown-text-editor), npm: [`markdown-text-editor`](https://www.npmjs.com/package/markdown-text-editor)) - Turns a standard `<textarea>` into a Markdown editor without replacing it, so normal form submission, validation and `required` keep working. Read and write the value through `id`, `name` or any selector and the editor stays in sync. Hybrid and plain editing modes, live preview, find and replace, table editing, draft recovery, merge tags, image uploads, 56 interface languages with RTL, light and dark themes. Open source, MIT-licensed.
 
 **Features**:
 
-- Fully responsive
-- Easy UI Customization
-- Hybrid and Plain Markdown Editing mode support
-- RTL Support, Lightweight
-- Heavy Content Support
-- Smart list continuation
-- Live Preview Mode
-- Automatic Light and Dark Mode Support
-- User-Friendly
-- Effortless Frutjam UI Integration
-- Actively Maintenaning
+- Hybrid and plain Markdown editing modes
+- Live preview, side by side or fullscreen
+- Find and replace with regex
+- Draft recovery after a crash
+- Merge tags for your own placeholders
+- Image uploads from the dialog, paste and drop
+- 56 interface languages, with RTL layout
+- Light and dark themes, inherited from the page
+- Smart list continuation and table editing
+- Fully responsive, easy to restyle
+- Handles long documents without slowing down
+- Actively maintained
 
 **Wysimark** (web: [`wysimark.com`](https://wysimark.com/), github: [`portive/wysimark`](https://github.com/portive/wysimark)) - The WYSIWYG editor for Markdown with integrations for React, Vue and Plain JavaScript. Supports CommonMark and GFM specs. Features tables, check lists, images, emojis and attachments. Comes with a modern interface and design. Features cloud based image uploads, attachments, and image resizing. MIT licensed.
 
