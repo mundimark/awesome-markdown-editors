@@ -87,7 +87,7 @@ Fast native split-pane Markdown editor and reader for Windows and macOS, built i
 
 **MDZip Studio**
 (web: [`mdzip.org/studio.html`](https://mdzip.org/studio.html), open source @ github [`mdzip-project/mdzip-studio`](https://github.com/mdzip-project/mdzip-studio)) -
-Markdown editor for Windows and Linux that saves a document together with its images in one MDZip (`.mdz`) file, a standard ZIP archive with a defined structure and entry point, so the pictures don't go missing when you email, upload or archive it, and any MDZip app opens the same document. Also edits plain `.md` files. Source, split and live preview views; pasted and dragged-in images are stored inside the document; Mermaid diagrams, syntax highlighting, footnotes and task lists; print and PDF export; copy as formatted text for Word or email. A portable version runs without installing, and on Windows `.mdz` files preview in File Explorer. Apache-2.0 licensed, built with Angular + Electron.
+Markdown editor for Windows, macOS and Linux that saves a document together with its images in one MDZip (`.mdz`) file, a standard ZIP archive with a defined structure and entry point, so the pictures don't go missing when you email, upload or archive it, and any MDZip app opens the same document. Also edits plain `.md` files. Source, split and live preview views; pasted and dragged-in images are stored inside the document; Mermaid diagrams, syntax highlighting, footnotes and task lists; print and PDF export; copy as formatted text for Word or email. On Mac it's also on Homebrew; on Windows a portable version runs without installing and `.mdz` files preview in File Explorer. Apache-2.0 licensed, built with Angular + Electron.
 
 
 ### Linux
