@@ -58,3 +58,9 @@ Native macOS Markdown viewer and editor built with Tauri 2 (Rust + TypeScript). 
 (web: [`slatemd.app`](https://www.slatemd.app), download @ github [`SlateMD`](https://github.com/Slatemd-App/slate-releases)) - 
 Super clean, focused, native macOS Markdown editor. Think in markdown. Reason with AI. Start with a folder of markdown files. Over time, AI turns it into a knowledge base that thinks with you. Slate keeps the structure intact. So when you bring AI into the loop, it actually understands what you wrote. Not just the words, but the shape of your thinking.
 
+
+## Markdown Browser Extensions
+
+
+**MD Publisher**
+(web: [`alapha888.github.io/muse-plugins/md-publisher.html`](https://alapha888.github.io/muse-plugins/md-publisher.html), Edge Add-ons: [`MD Publisher`](https://microsoftedge.microsoft.com/addons/detail/md-%E6%8E%92%E7%89%88%E5%8A%A9%E6%89%8B/ggimifkpgpbnpempalpkmnnlplklgkdi)) - Microsoft Edge extension with a built-in Markdown editor that copies formatted rich text for pasting into WeChat Official Accounts, Zhihu, and Juejin. Formatting runs locally in the browser, no account or upload. Free core flow; Pro is a one-time ¥19.90 activation (not a subscription). Edge-only; source code is not public, hence the Commercial Edition listing.
