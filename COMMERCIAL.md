@@ -38,6 +38,10 @@ no matter if the basic usage is free or you only have ads or such.
 
 ### Apple Mac OS X
 
+**notePad++++**
+(web: [`notepad-plus-plus-mac.com`](https://notepad-plus-plus-mac.com/en/markdown-editor-for-mac-2026/)) -
+macOS text editor for local Markdown files with side-by-side live preview, two-way scrolling, and an optional connector that shows which source line matches the rendered block. Exports HTML, PDF, and long PNG images, with Word DOCX and static website export available in Pro.
+
 **PrettyMD**
 (web: [`prettymd.app`](https://prettymd.app)) ($19 one-time) - Simple, beautiful desktop app for reading and reviewing the Markdown your AI writes. Built for the `.md` files produced by AI tools like ChatGPT, Claude, and coding agents — clean typography, GitHub Flavored Markdown, and a calm reading view instead of raw text. One-time purchase, no subscription. Available for macOS (Apple Silicon) and Windows.
 
