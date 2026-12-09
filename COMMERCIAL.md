@@ -41,6 +41,10 @@ no matter if the basic usage is free or you only have ads or such.
 **PrettyMD**
 (web: [`prettymd.app`](https://prettymd.app)) ($19 one-time) - Simple, beautiful desktop app for reading and reviewing the Markdown your AI writes. Built for the `.md` files produced by AI tools like ChatGPT, Claude, and coding agents — clean typography, GitHub Flavored Markdown, and a calm reading view instead of raw text. One-time purchase, no subscription. Available for macOS (Apple Silicon) and Windows.
 
+**Italics**
+(web: [`useitalics.com`](https://useitalics.com)) (free to read; editing $19/year or $24 one-time after a 14-day trial) -
+Markdown viewer and editor for Windows and macOS that opens the `.md` files ChatGPT and Claude create as clean documents you can read and edit like Word. Tables, task lists, footnotes, GitHub alerts and Mermaid diagrams render in place, and the file stays plain Markdown. Built with Tauri, not Electron.
+
 **MacMD Viewer** 
 (web: [`macmdviewer.com`](https://macmdviewer.com)) ($19.99 one-time) - Native macOS Markdown viewer in SwiftUI — read-only, pairs with your editor of choice. Renders GitHub Flavored Markdown via WKWebView, with Mermaid diagrams, syntax highlighting for 190+ languages, and a QuickLook extension (press Space on any `.md` file in Finder). Live file reload (~50ms refresh after disk write) makes it well-suited for previewing files written by AI agents like Claude Code, Cursor, or Copilot. 2 MB binary, native Apple Silicon, no Electron. macOS 14+.
 
