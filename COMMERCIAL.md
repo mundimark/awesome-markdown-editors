@@ -54,6 +54,11 @@ Native macOS Markdown viewer and editor built with Tauri 2 (Rust + TypeScript). 
 (web: [`getmd.ma`](https://getmd.ma)) (free) - Native macOS Markdown viewer built with SwiftUI — read-only, focused on viewing not editing. Renders GitHub Flavored Markdown with Mermaid diagrams, syntax highlighting, table of contents sidebar, and Git history browsing. Tabbed interface for multiple files, inline image rendering, and dark mode. Built for developers who need a fast, lightweight way to read README files, documentation, and AI-generated Markdown. Native Apple Silicon, no Electron. macOS 14+.
 
 
+**Momo**
+(web: [`momowrite.com`](https://momowrite.com), download @ github [`zhangtuansia/momo-releases`](https://github.com/zhangtuansia/momo-releases)) ($19.99 one-time, 7-day trial) - 
+Native macOS Markdown editor and reader (Swift + AppKit, Apple Silicon, macOS 14+) for the folders AI coding agents work in. Opens the whole folder (Markdown, code, HTML, images, PDFs), renders GFM tables, GitHub alerts, Mermaid and KaTeX, and keeps files as plain `.md` on disk. Select a passage, add an inline comment, and hand it to Claude Code or Codex over a local MCP server.
+
+
 **Slate**
 (web: [`slatemd.app`](https://www.slatemd.app), download @ github [`SlateMD`](https://github.com/Slatemd-App/slate-releases)) - 
 Super clean, focused, native macOS Markdown editor. Think in markdown. Reason with AI. Start with a folder of markdown files. Over time, AI turns it into a knowledge base that thinks with you. Slate keeps the structure intact. So when you bring AI into the loop, it actually understands what you wrote. Not just the words, but the shape of your thinking.
