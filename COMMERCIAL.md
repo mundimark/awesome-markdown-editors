@@ -27,6 +27,10 @@ no matter if the basic usage is free or you only have ads or such.
 (web: [`md0.io`](https://md0.io)) - Free suite of online Markdown tools. Includes a live editor with split-pane preview, WYSIWYG editor, table editor, and a full set of converters (Markdown to HTML, PDF, DOCX, CSV, Excel), generators (table, README, TOC), and a formatter. No login required for any tool.
 
 
+**Easy Markdown Editor**
+(web: [`easymarkdowneditor.com`](https://easymarkdowneditor.com)) - Free online Markdown editor and viewer (not the EasyMDE JavaScript library). Live GitHub Flavored Markdown preview, Mermaid diagrams, syntax highlighting for 180+ languages, Markdown to HTML export with diagrams embedded as SVG, print to PDF, and a presentation mode that turns headings into slides. No signup; documents are saved in the browser's local storage.
+
+
 ## Markdown CMS
 
 
