@@ -61,5 +61,5 @@ Super clean, focused, native macOS Markdown editor. Think in markdown. Reason wi
 
 ### Universal
 
-**Markd.ly**
+**Markdly**
 (web: [`bravely.dev/markdly`](https://bravely.dev/markdly)) ($19.99 one-time) - Native Markdown editor for Mac, Windows, Linux, iPhone, iPad and Android, with editor, preview and split views on every device. Mermaid diagrams and LaTeX math render as you type, even offline. On the desktop: HTML, PDF, Word, EPUB, LaTeX and slide export, your own CSS, snippets, vim mode, encrypted documents and folder search. Native, not Electron. One purchase unlocks every platform.
