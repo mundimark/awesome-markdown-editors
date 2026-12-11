@@ -27,6 +27,10 @@ no matter if the basic usage is free or you only have ads or such.
 (web: [`md0.io`](https://md0.io)) - Free suite of online Markdown tools. Includes a live editor with split-pane preview, WYSIWYG editor, table editor, and a full set of converters (Markdown to HTML, PDF, DOCX, CSV, Excel), generators (table, README, TOC), and a formatter. No login required for any tool.
 
 
+**MarkdownEdit (markdownedit.app)**
+(web: [`markdownedit.app`](https://markdownedit.app/en/)) - Free online Markdown editor and viewer with live preview. Open a .md file or write side by side, with Mermaid diagrams, LaTeX math and tables, then export to PDF, Word (.docx) or HTML. No sign-up; documents are saved in the browser. Not related to the MarkdownEdit entry above.
+
+
 ## Markdown CMS
 
 
