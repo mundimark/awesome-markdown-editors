@@ -79,6 +79,10 @@ Fast native split-pane Markdown editor and reader for Windows and macOS, built i
 (open source @ github [`Omibranch/qnote`](https://github.com/Omibranch/qnote)) - 
 Minimal frameless notepad for Linux built with Tauri 2 (Rust + TypeScript). Features Markdown editing with live preview, real PDF export via Typst, OCR via Tesseract, automatic version history with snapshots, dark/light themes, and custom fonts. Available on AUR.
 
+**Rivet Notes** 
+(web: [`rivetsoft.org`](https://rivetsoft.org), open source @ github [`rivetsoft/apps`](https://github.com/rivetsoft/apps/tree/main/apps/rivet-notes)) - 
+Markdown notes in plain folders for Linux, written in Rust with egui. Any folder of `.md` files is a vault. Live mode shows rendered Markdown on every line but the one you're on, with a source mode, `[[links]]` and backlinks, typed properties, daily notes and todos. MIT OR Apache-2.0.
+
 
 ### Microsoft Windows
 
