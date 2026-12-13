@@ -72,6 +72,10 @@ Local-first Markdown note-taking app built with Tauri 2 (Rust + Next.js). Organi
 (web: [`3xian.github.io/PinkDown`](https://3xian.github.io/PinkDown/), open source @ github [`3xian/PinkDown`](https://github.com/3xian/PinkDown)) -
 Fast native split-pane Markdown editor and reader for Windows and macOS, built in Rust with egui. Features live preview, UTF-8 and UTF-16 decoding, drag-and-drop file opening, system font selection, and checksum-verified in-app updates. MIT licensed.
 
+**Textida**
+(web: [`textida.nks-hub.cz`](https://textida.nks-hub.cz/en/), open source @ github [`nks-hub/textida`](https://github.com/nks-hub/textida)) -
+Desktop text editor with Markdown reading, editing and source modes, a preview beside the source and a dockable headings panel. Opens files larger than RAM by reading them in pages. Available for Windows and macOS, with Linux preview builds. MIT licensed.
+
 
 ### Linux
 
