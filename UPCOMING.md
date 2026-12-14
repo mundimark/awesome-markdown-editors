@@ -68,6 +68,10 @@ Ultra-lightweight cross-platform Markdown preview app built with Rust and the sy
 (web: [`noteriv.com`](https://www.noteriv.com), open source @ github [`thejacedev/Noteriv`](https://github.com/thejacedev/Noteriv)) -
 Local-first Markdown note-taking app built with Tauri 2 (Rust + Next.js). Organizes `.md` files into vaults with wiki-links, backlinks, a force-directed graph view, kanban board, daily notes, full-text search, KaTeX math, Mermaid diagrams, and a `[TOC]` widget. Extensible via a plugin API and custom CSS themes, with Git and WebDAV sync. Cross-platform (Linux, macOS, Windows), MIT licensed.
 
+**Numen**
+(web: [`numen.md`](https://numen.md), open source @ github [`jiva-studio/numen`](https://github.com/jiva-studio/numen)) -
+Free, open-source desktop app for notes and learning. Keeps notes as plain Markdown files in a local folder (a vault), with linked notes, a graph, and spaced-repetition flashcards built from your notes. Plugins add OCR, speech-to-text, importing books and videos, and an AI agent and MCP server. Built with Go + Wails (Vue frontend), AGPL-3.0 licensed. Works on macOS, Windows, and Linux.
+
 **PinkDown**
 (web: [`3xian.github.io/PinkDown`](https://3xian.github.io/PinkDown/), open source @ github [`3xian/PinkDown`](https://github.com/3xian/PinkDown)) -
 Fast native split-pane Markdown editor and reader for Windows and macOS, built in Rust with egui. Features live preview, UTF-8 and UTF-16 decoding, drag-and-drop file opening, system font selection, and checksum-verified in-app updates. MIT licensed.
