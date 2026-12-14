@@ -58,3 +58,5 @@ Native macOS Markdown viewer and editor built with Tauri 2 (Rust + TypeScript). 
 (web: [`slatemd.app`](https://www.slatemd.app), download @ github [`SlateMD`](https://github.com/Slatemd-App/slate-releases)) - 
 Super clean, focused, native macOS Markdown editor. Think in markdown. Reason with AI. Start with a folder of markdown files. Over time, AI turns it into a knowledge base that thinks with you. Slate keeps the structure intact. So when you bring AI into the loop, it actually understands what you wrote. Not just the words, but the shape of your thinking.
 
+**MerPlant**
+(web: [`merplant.xyz`](https://merplant.xyz)) (free tier, Pro from $6.99/mo or $99 lifetime) - Native Mermaid, PlantUML and Graphviz DOT diagram studio for iPhone, iPad and Mac — paste code, get a print-quality diagram. Renders entirely on-device (no account, no rendering server) and exports PNG up to 4x, SVG and PDF. iOS 18+, macOS 15+.
