@@ -25,6 +25,10 @@ Read-only Markdown (pre)viewer with inline review comments, distributed as a sin
 
 
 
+**iLoveDevTool Markdown Viewer**
+(web: [`www.ilovedevtool.com/en-US/tools/markdown-reader`]) -
+Online Markdown viewer & editor: open and preview .md and README files with GitHub Flavored Markdown, syntax highlighting, Mermaid diagrams, and math rendering; includes find & replace, focus mode, and shareable links. Free, no signup required.
+
 ## Markdown Desktop Editors
 
 ### Editor Plugins
