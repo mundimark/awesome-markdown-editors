@@ -80,6 +80,11 @@ Fast native split-pane Markdown editor and reader for Windows and macOS, built i
 Minimal frameless notepad for Linux built with Tauri 2 (Rust + TypeScript). Features Markdown editing with live preview, real PDF export via Typst, OCR via Tesseract, automatic version history with snapshots, dark/light themes, and custom fonts. Available on AUR.
 
 
+**Rustidian**
+(web: [sample notebook](https://masihmoafi.com/rustidian/draw/index.html), open source @ github [`MasihMoafi/rustidian`](https://github.com/MasihMoafi/rustidian)) -
+A native Linux Markdown editor written in Rust. Open an existing folder of notes, follow wiki links and explore connections in a graph. Files stay in their original folders.
+
+
 ### Microsoft Windows
 
 **MannyMarker**  
