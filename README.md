@@ -392,6 +392,13 @@ More / Articles
  github: [`djosci/MDLook`](https://github.com/djosci/MDLook)) -
 Portable, fully offline Markdown editor for Windows. No install, no internet, no Electron — uses WebView2 at just 42 MB total. Features split-pane editing with live preview, dark mode, KaTeX math, Mermaid diagrams, syntax highlighting, and export to HTML.
 
+**Personal Markdown Library**
+(web: [`github.com/Beig-Rules/Personal-Markdown-Library`](https://github.com/Beig-Rules/Personal-Markdown-Library)) -
+local-first library and editor for scattered Markdown folders: files stay where they are,
+explainable Persian/English search, inbox classification, duplicate/broken-link reports,
+zero-dependency Windows exe, fully offline, MIT licensed
+
+
 ### Apple Mac OS X
 
 **LitSquare Ink MD**
