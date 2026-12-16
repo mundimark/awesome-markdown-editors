@@ -58,3 +58,6 @@ Native macOS Markdown viewer and editor built with Tauri 2 (Rust + TypeScript). 
 (web: [`slatemd.app`](https://www.slatemd.app), download @ github [`SlateMD`](https://github.com/Slatemd-App/slate-releases)) - 
 Super clean, focused, native macOS Markdown editor. Think in markdown. Reason with AI. Start with a folder of markdown files. Over time, AI turns it into a knowledge base that thinks with you. Slate keeps the structure intact. So when you bring AI into the loop, it actually understands what you wrote. Not just the words, but the shape of your thinking.
 
+
+**FoliumText**
+(web: [`foliumtext.bafaloukas.co.uk`](https://foliumtext.bafaloukas.co.uk), App Store: [`id6841567257`](https://apps.apple.com/app/id6841567257)) (free) - Native Markdown viewer and editor for macOS, iPhone and iPad, built with SwiftUI. Renders documents with native views rather than a web page, with a live preview beside the source on Mac and iPad. Supports GitHub Flavored Markdown tables, task lists and footnotes, syntax highlighting, KaTeX math and Mermaid diagrams (both offline), an outline, a folder sidebar, and HTML/PDF export. No account, no ads, no tracking. macOS 14+, iOS 18+.
