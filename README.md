@@ -392,6 +392,11 @@ More / Articles
  github: [`djosci/MDLook`](https://github.com/djosci/MDLook)) -
 Portable, fully offline Markdown editor for Windows. No install, no internet, no Electron — uses WebView2 at just 42 MB total. Features split-pane editing with live preview, dark mode, KaTeX math, Mermaid diagrams, syntax highlighting, and export to HTML.
 
+
+**Leafnote**
+(github: [`chtj1024/leafnote`](https://github.com/chtj1024/leafnote)) -
+Lightweight, offline, Notion-style block Markdown editor for Windows that edits local `.md` files directly with zero accounts, zero hidden databases, and zero npm dependencies. Uses a native Windows WebView2 window instead of Electron, and features `/` slash commands, interactive tables, checklists, highlight colors, clipboard image paste, A4 PDF export, raw Markdown view, and light/dark themes.
+
 ### Apple Mac OS X
 
 **LitSquare Ink MD**
