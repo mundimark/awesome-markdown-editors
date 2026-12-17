@@ -72,6 +72,10 @@ Local-first Markdown note-taking app built with Tauri 2 (Rust + Next.js). Organi
 (web: [`3xian.github.io/PinkDown`](https://3xian.github.io/PinkDown/), open source @ github [`3xian/PinkDown`](https://github.com/3xian/PinkDown)) -
 Fast native split-pane Markdown editor and reader for Windows and macOS, built in Rust with egui. Features live preview, UTF-8 and UTF-16 decoding, drag-and-drop file opening, system font selection, and checksum-verified in-app updates. MIT licensed.
 
+**Vellora**
+(web: [`mirad-tech.github.io/vellora`](https://mirad-tech.github.io/vellora/), open source @ github [`mirad-tech/vellora`](https://github.com/mirad-tech/vellora)) -
+Native WYSIWYG Markdown editor built with Qt 6 and Rust (no Electron/WebView). F6 toggles between rendered and source view, autosave, works fully offline by default with no account or telemetry. Windows, Linux (AppImage) and macOS (preview). MIT licensed.
+
 
 ### Linux
 
