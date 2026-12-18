@@ -297,6 +297,12 @@ Scratch is a lightweight, offline-first markdown notes app with WYSIWYG editing 
 
 [The code resides on GitHub](https://github.com/erictli/scratch)
 
+[**Noteelus**](https://noteelus.github.io/) (FREE, open source)
+
+Noteelus is an offline-first Markdown notes app built with Kotlin Multiplatform for macOS, Windows, and Android. Notes are stored locally on your device with no account required, and support live math tables, charts, offline 2D/3D travel maps, Spaces, a weekly Agenda, an infinite whiteboard, local semantic search, AES-256-GCM encrypted folders, and optional Google Drive sync.
+
+[The code resides on GitHub](https://github.com/Noteelus/Noteelus)
+
 
 ### Linux
 
