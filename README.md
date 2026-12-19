@@ -217,6 +217,10 @@ In addition to including some very nice looking css based themes it also leverag
 
 The current version, 0.9.23-1, still has some minor bugs and the OS X version is still in beta but, wow, does it look great!
 
+[**Markwell**](https://vellumworks.dev/) (Free reader, $5.99 Pro)
+
+Offline-first Markdown reader, visual/split editor, and native vector PDF exporter for macOS, Windows, and Linux. Bundles KaTeX math, Mermaid diagrams, and multilingual/RTL typography locally with zero telemetry.
+
 [**MarkFlowy**](https://github.com/drl990114/MarkFlowy) (FREE, open source)
 
 MarkFlowy is a very lightweight editor with built-in ChatGPT plugin (Although it is not mature enough, it is growing very fast.), allowing you to improve your editing efficiency and experience.
