@@ -96,6 +96,9 @@ Desktop Markdown editor for Windows with live preview and independently toggleab
 (web: [`tinta.cc`](https://tinta.cc), open source @ github [`oipoistar/tinta`](https://github.com/oipoistar/tinta)) -
 Fast, lightweight Markdown viewer and reader for Windows built with native C++ and Direct2D/DirectWrite for hardware-accelerated text rendering -- a single portable exe under 1 MB that cold-starts in ~200 ms, no Electron, no bundled browser, no installer. Designed as the double-click default for `.md` files: 10 themes (5 light, 5 dark incl. an OLED-friendly pure black), table of contents, folder browser, full-text search, rich tables, text selection, Ctrl+scroll zoom, drag & drop, and an edit mode with live preview. Installable via Scoop. MIT licensed.
 
+**PELDUNE**
+(web: [`peldune.com`](https://www.peldune.com)) ($29.99 one-time, 14-day free trial) -
+Markdown editor for Windows and macOS (Apple Silicon) that edits `.md` files in place and lets you review outside changes (from AI coding agents, sync tools or other editors) before saving. Saves only the lines you edited and preserves encoding and line endings, so git diffs stay small. Block Pick, Note Mode, raw source view, outline, YouTube inline playback, CSV table import/export, Mermaid, PDF/HTML/DOCX export.
 
 ### Apple Mac OS X
 
