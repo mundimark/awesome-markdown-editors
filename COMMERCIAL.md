@@ -19,6 +19,9 @@ no matter if the basic usage is free or you only have ads or such.
 (web: [`pdf2md.pro`](https://pdf2md.pro/)), - Free online PDF to Markdown converter with browser-based processing for full privacy. Supports batch conversion, smart formatting detection, and live preview.
 
 
+**PDFMDTools**
+(web: [`pdfmdtools.com`](https://pdfmdtools.com/markdown-to-pdf)) - Edit Markdown with a live preview, inspect the generated PDF and jump from a table row back to its Markdown source line.
+
 **MarkdownEdit**
 (web: [`markdownedit-silk.vercel.app`](https://markdownedit-silk.vercel.app)) - Free split-pane Markdown editor with live preview and syntax highlighting. No signup required. Features instant rendering and a clean, distraction-free interface.
 

@@ -115,9 +115,6 @@ github: [`Cveinnt/LetsMarkdown.com`](https://github.com/Cveinnt/LetsMarkdown.com
   **MD2PDF.cc**
  (web: [`md2pdf.cc`](https://md2pdf.cc/)), - A privacy-first, client-side Markdown to PDF converter with KaTeX & Mermaid support.
 
-**PDFMDTools**
-(web: [`pdfmdtools.com`](https://pdfmdtools.com/markdown-to-pdf)) - Edit Markdown with a live preview, inspect the generated PDF and jump from a table row back to its Markdown source line.
-
 **Taskade**
 (web: [`taskade.com`](https://taskade.com),
  github: [`taskade/taskade`](https://github.com/taskade/taskade)) - Collaborative workspace with a built-in Markdown editor, real-time collaboration, AI writing assistance, and structured task management. Supports multiple views including lists, boards, and mind maps.
