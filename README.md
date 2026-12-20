@@ -434,6 +434,10 @@ mxMarkEdit is a free software for Mac for writing texts and todo items in Markdo
 
 Free, open-source macOS editor with three-way merge for concurrent editing, auto-save, focus mode, git gutter markers, and PDF/HTML export. Built for workflows where multiple authors (including AI agents) edit the same files.
 
+**[Slate Viewer](https://slateviewer.com/)** (Mac App Store: [id6789441727](https://apps.apple.com/app/id6789441727)) (Free core, optional one-time Slate Plus)
+
+Native macOS 26+ (Apple Silicon) local-first reader for Markdown and AI result files. Supports Preview/Raw toggle, zoomable Mermaid diagrams, expanded wide Markdown and CSV/TSV tables, Apple-signed Finder Quick Look preview for `.md`/`.markdown`, and local non-destructive English–Simplified Chinese translation—plus `.json`, `.yaml`, `.jsonl`/`.ndjson`, and `.log` files. Core reading is free on the Mac App Store; optional one-time Slate Plus unlock adds folder tree browsing, offline Markdown export to HTML/PNG/JPG, extra themes, and Light Edit (no subscription).
+
 ## Markdown Mobile Editors
 ### Android
 
