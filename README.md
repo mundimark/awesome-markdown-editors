@@ -297,6 +297,9 @@ Scratch is a lightweight, offline-first markdown notes app with WYSIWYG editing 
 
 [The code resides on GitHub](https://github.com/erictli/scratch)
 
+[**Lode**](https://lodenotes.com) (FREE, open source, free or paid sync options)
+
+Lode is an offline-first, cross-platform note-taking app written in rust and designed to be lightweight and performant. It is extremely feature rich, with a rich plugin system that allows easy conversion of Obsidian plugins. It features markdown-style smallcaps, underlining, text colors. Advanced table support. Rich, custom templates. Hundreds of commands. Smart outlines. Scheduled backups. Recurring tasks. Rich theme support, and more.
 
 ### Linux
 
