@@ -132,6 +132,10 @@ Open-source local-first Markdown outliner for macOS. Knopo stores notes as ordin
 (web: [`openmarkdown.dev`](https://openmarkdown.dev)) -
 Fast, local-first Markdown editor for macOS, built with Rust and Tauri (not Electron). Plain `.md` files on disk — no account, no telemetry, no lock-in. Ships an MCP server so your coding agent can open a file and rewrite one section at a time in place, keeping your cursor and scroll put, so you and your agent write in the same file without stepping on each other. Universal binary, signed and notarized; free.
 
+**Wordhoard**
+(web: [`wordhoard.simonilincev.com`](https://wordhoard.simonilincev.com), open source @ github [`Destaq/wordhoard`](https://github.com/Destaq/wordhoard)) -
+Free journal and novel editor for macOS with a daily word goal. Markdown formatting shows as you type, and a manuscript is one long page with an outline and version history. Exports to Markdown and Word. Writing is saved on your Mac. MIT licensed.
+
 
 ## Markdown Mobile Editors
 
