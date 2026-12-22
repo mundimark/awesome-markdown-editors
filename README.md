@@ -159,6 +159,10 @@ Deepdwn is an offline-only, feature-rich markdown editor for Windows, Mac and Li
 
 Supports image drag and drop, charts and diagrams, sheet music and tabs, table auto-formatting, tags and categories, and more.
 
+[**Dostoevsky**](https://dostoevsky.app) (FREE, open source @ github [`meroving/dostoevsky`](https://github.com/meroving/dostoevsky))
+
+Dostoevsky is a distraction-free writing app for macOS, Windows and Linux that saves one plain Markdown file. It keeps every version of a word, sentence or paragraph in place: hover over a phrase, press ↓ and read the next version with the real sentence around it. Cut text stays faded where it was, comments sit in the margin, and all three are kept in HTML comments at the end of the file, so other editors show clean text. Exports to PDF, Word, ePub and HTML. Native (Rust and GPUI, no web view), no account, no tracking.
+
 [**Ferrite**](https://getferrite.dev) (FREE, open source @ github [`OlaProeis/Ferrite`](https://github.com/OlaProeis/Ferrite))
 
 Ferrite is a fast, lightweight Markdown editor built with Rust and egui for a native, responsive experience on Windows, Linux, and macOS. Features include WYSIWYG editing with live preview, native MermaidJS diagram rendering (11 diagram types), split view with dual editable panes, multi-format support (Markdown, JSON, CSV, YAML, TOML), Git integration with visual status indicators, semantic minimap, syntax highlighting for 100+ languages, 25+ color themes, multi-encoding file support, workspace mode with file tree and search, and Zen mode for distraction-free writing.
