@@ -58,3 +58,9 @@ Native macOS Markdown viewer and editor built with Tauri 2 (Rust + TypeScript). 
 (web: [`slatemd.app`](https://www.slatemd.app), download @ github [`SlateMD`](https://github.com/Slatemd-App/slate-releases)) - 
 Super clean, focused, native macOS Markdown editor. Think in markdown. Reason with AI. Start with a folder of markdown files. Over time, AI turns it into a knowledge base that thinks with you. Slate keeps the structure intact. So when you bring AI into the loop, it actually understands what you wrote. Not just the words, but the shape of your thinking.
 
+
+### Cross-Platform (Mac, Windows, Linux)
+
+**Kanban Pro**
+(web: [`goodguyapps.com`](https://goodguyapps.com), download @ github [`donkruger/Kanban`](https://github.com/donkruger/Kanban/releases)) (free) -
+Local-first Markdown project manager for macOS, Windows and Linux. Every task is a Markdown file with YAML frontmatter and every doc is a nested `.md` page with wikilinks, in a folder you choose; edits from other editors, Git or AI agents are picked up live, and unknown frontmatter keys are kept. Board, List, Calendar, Gantt and Docs views; a `kp` CLI and MCP server for AI coding agents. No account.
