@@ -119,6 +119,10 @@ github: [`Cveinnt/LetsMarkdown.com`](https://github.com/Cveinnt/LetsMarkdown.com
 (web: [`taskade.com`](https://taskade.com),
  github: [`taskade/taskade`](https://github.com/taskade/taskade)) - Collaborative workspace with a built-in Markdown editor, real-time collaboration, AI writing assistance, and structured task management. Supports multiple views including lists, boards, and mind maps.
 
+**MarkView**
+(web: [`markview.art`](https://markview.art),
+ github: [`acheding/markview`](https://github.com/acheding/markview)) - Local-first Markdown editor that runs entirely in the browser: live preview with synced scrolling, Mermaid and KaTeX, open and save local `.md` files, share documents via self-contained links, offline PWA.
+
 ## WYSIWYG Markdown Editors for Integration in Web Apps
 
 Editors designed to be used by developers for use in websites and web apps.
