@@ -58,3 +58,7 @@ Native macOS Markdown viewer and editor built with Tauri 2 (Rust + TypeScript). 
 (web: [`slatemd.app`](https://www.slatemd.app), download @ github [`SlateMD`](https://github.com/Slatemd-App/slate-releases)) - 
 Super clean, focused, native macOS Markdown editor. Think in markdown. Reason with AI. Start with a folder of markdown files. Over time, AI turns it into a knowledge base that thinks with you. Slate keeps the structure intact. So when you bring AI into the loop, it actually understands what you wrote. Not just the words, but the shape of your thinking.
 
+
+**VeloUtils**
+(web: [`veloutils.app`](https://veloutils.app)) (free) - Native macOS developer toolbox built with SwiftUI, with a split Markdown editor and live preview. Scrolling stays in sync, the editor tints syntax as you type, and find works in both panes. Works offline, with no account and no telemetry. Also has tools for Mermaid, JSON, CSV, text diff and regex. Also on the [Mac App Store](https://apps.apple.com/app/veloutils/id6816421505).
+
