@@ -139,6 +139,10 @@ Fast, local-first Markdown editor for macOS, built with Rust and Tauri (not Elec
 
 ### Apple iOS/iPhone
 
+**Manuscript Writer**
+(web: [`manuscript.paretoarc.com`](https://manuscript.paretoarc.com/tools/scriv-to-markdown/)) -
+Offline-first Markdown & long-form writing studio for iOS and iPadOS with a free browser-based `.scriv` to Markdown converter (`scriv-to-markdown`), Scrivener-style chapter binders, and one-tap DOCX/EPUB export — no account, no cloud lock-in, zero telemetry.
+
 
 ## Misc
 
