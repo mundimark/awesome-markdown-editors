@@ -27,6 +27,10 @@ no matter if the basic usage is free or you only have ads or such.
 (web: [`md0.io`](https://md0.io)) - Free suite of online Markdown tools. Includes a live editor with split-pane preview, WYSIWYG editor, table editor, and a full set of converters (Markdown to HTML, PDF, DOCX, CSV, Excel), generators (table, README, TOC), and a formatter. No login required for any tool.
 
 
+**Graphite**
+(web: [`graphite.aroice.in`](https://graphite.aroice.in/?ref=github)) - Markdown writing app for long texts. Works offline, no account needed to write. Focus mode, footnotes, tables, KaTeX maths and Mermaid diagrams. Saves to the browser, a folder or your own Google Drive. Free to write, with a paid Pro.
+
+
 ## Markdown CMS
 
 
