@@ -9,7 +9,7 @@ for Linux, Apple OS X, Microsoft Windows, the World Wide Web and more.
 
 ## Markdown Online Editors
 
-**Voalc Markdown Studio** (web: [https://voalc.com](https://voalc.com), open source @ github [voalc/markdown](https://github.com)) - Client-side multi-dialect Markdown and rich-text editor that converts one document between rich text, GitHub, Reddit (with Old Reddit strict mode), Discord, Slack mrkdwn, and CommonMark, with live preview, spreadsheet table paste, and standalone HTML, PDF, and DOCX export. Runs entirely in the browser with no backend server, local `.md` file open/save, URL-encoded link sharing, and offline PWA support. MIT licensed.
+**Voalc Markdown Studio** (web: [voalc.com](https://markdown.voalc.com/), open source on GitHub: [voalc/markdown](https://github.com/voalc/markdown)) - Client-side multi-dialect Markdown and rich-text editor that converts one document between rich text, GitHub, Reddit (with Old Reddit strict mode), Discord, Slack mrkdwn, and CommonMark, with live preview, spreadsheet table paste, and standalone HTML, PDF, and DOCX export. Runs entirely in the browser with no backend server, local `.md` file open/save, URL-encoded link sharing, and offline PWA support. MIT-licensed.
 
 **Bangle.io**
 (web: [`app.bangle.io`](https://app.bangle.io/), open source @ github [`bangle-io/bangle-io`](https://github.com/bangle-io/bangle-io)) -
