@@ -44,6 +44,10 @@ escaped pipe handling, Unicode/CJK width support, release ZIPs, tests, and CI.
 (web: [`binderus.com`](https://www.binderus.com), open source frontend @ github [`binderus/binderus`](https://github.com/binderus/binderus)) -
 Local-first note-taking app with Notion-style WYSIWYG editing for plain text and Markdown files, Obsidian-style philosophy for local files, a plugin system with AI/LLM plugin, custom themes, and optional encrypted vaults. No cloud, no account, no subscription. ~9 MB, built with Tauri + Rust, works on Windows, Mac, and Linux.
 
+**Downright**
+(web: [`crueber.github.io/downright`](https://crueber.github.io/downright/), open source @ github [`crueber/downright`](https://github.com/crueber/downright)) -
+Snappy, strictly offline Markdown viewer and editor for macOS, Windows, and Linux, with split view and a CLI. Built with Go, Wails v3, Svelte 5, and CodeMirror 6. MIT licensed.
+
 **Glyph**
 (open source @ github [`hamidfzm/glyph`](https://github.com/hamidfzm/glyph)) -
 Cross-platform native Markdown viewer and editor built with Tauri 2 (Rust + React 19). Features GitHub Flavored Markdown, KaTeX math, Mermaid diagrams, wikilinks with backlinks, multi-file tabs, 6 syntax themes, AI summarization (Claude/OpenAI/Ollama), text-to-speech, and platform-native styling. Offline-first, MIT licensed. Works on macOS, Windows, and Linux.
