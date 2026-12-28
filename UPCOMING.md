@@ -25,6 +25,11 @@ Read-only Markdown (pre)viewer with inline review comments, distributed as a sin
 
 
 
+**Infinio Tools Markdown Live Preview**
+(web: [`infiniotools.com/dev/markdown-preview`](https://infiniotools.com/dev/markdown-preview)) -
+Free in-browser GitHub Flavored Markdown editor with live preview, formatting toolbar, heading outline, HTML source view and export. No signup.
+
+
 ## Markdown Desktop Editors
 
 ### Editor Plugins
