@@ -334,7 +334,10 @@ More / Articles
 - [12 Best Markdown Editors for Linux](http://bettertechtips.com/linux/markdown-editor-linux), Better Tech Tips, July 2017
   -- incl. Remarkable, Mark My Words, ReText, Ghostwriter, Abricotine, Typora ($$, Free in beta), Haroopad ($$, Donationware), Caret ($25), GitBook Editor, LightMd Editor, EME (Elegant Markdown Editor), PileMd
 
-
+**Reze**
+(web: [`reze.vexlor.dev`](https://reze.vexlor.dev),
+github: [`YashMahawa/reze`](https://github.com/YashMahawa/reze)) -
+Free and open source native Markdown notes for Linux, Windows and macOS, written in Rust with no web engine. LaTeX, diagrams and PDF export.
 
 ### Microsoft Windows
 
@@ -441,6 +444,11 @@ Free, open-source macOS editor with three-way merge for concurrent editing, auto
 (web: [`gsantner.net`](https://gsantner.net/project/markor.html),
 github: [`gsantner/markor`](https://github.com/gsantner/markor)) -
 Markor is an open source text editor for Android. This project aims to make an editor that is versatile, flexible, and lightweight. Markor utilizes simple markup formats like Markdown and todo.txt for note-taking and list management.
+
+**Reze**
+(web: [`reze.vexlor.dev`](https://reze.vexlor.dev),
+github: [`YashMahawa/reze`](https://github.com/YashMahawa/reze)) -
+Free and open source Markdown notes for Android, written in Kotlin with Material 3 Expressive design.
 
 ### iOS
 **ArveleaWriter**
