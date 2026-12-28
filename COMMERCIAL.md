@@ -27,6 +27,10 @@ no matter if the basic usage is free or you only have ads or such.
 (web: [`md0.io`](https://md0.io)) - Free suite of online Markdown tools. Includes a live editor with split-pane preview, WYSIWYG editor, table editor, and a full set of converters (Markdown to HTML, PDF, DOCX, CSV, Excel), generators (table, README, TOC), and a formatter. No login required for any tool.
 
 
+**Markdown to Docs**
+(web: [`markdowntodocs.com`](https://markdowntodocs.com/), public benchmark fixtures (MIT) @ github: [`pagerow-dev/markdown-ai-export-benchmarks`](https://github.com/pagerow-dev/markdown-ai-export-benchmarks)) - Local in-browser Markdown editor and AI answer converter for Google Docs, Word (.docx) with editable supported equations (complex matrices/cases remain as text with a warning), clean PDF, and Mermaid diagrams — zero server uploads and no sign-up required; free core web studio (Freemium / Early Access for Pro features).
+
+
 ## Markdown CMS
 
 
