@@ -297,6 +297,10 @@ Scratch is a lightweight, offline-first markdown notes app with WYSIWYG editing 
 
 [The code resides on GitHub](https://github.com/erictli/scratch)
 
+[**Zheye**](https://zheye.zmzai.cloud/en/) (FREE, open source @ github [`zmzai-cloud/zheye`](https://github.com/zmzai-cloud/zheye))
+
+Local-first Markdown knowledge base (MIT, Tauri 2 + Rust) for macOS and Windows. Stores notes as plain `.md` files with `[[wiki]]` backlinks, Mermaid/whiteboard support, and click-to-verify AI citations that jump directly back to the exact source paragraph using Ollama, LM Studio, or any OpenAI-compatible model.
+
 
 ### Linux
 
