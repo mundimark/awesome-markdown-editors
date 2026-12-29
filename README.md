@@ -392,6 +392,10 @@ More / Articles
  github: [`djosci/MDLook`](https://github.com/djosci/MDLook)) -
 Portable, fully offline Markdown editor for Windows. No install, no internet, no Electron — uses WebView2 at just 42 MB total. Features split-pane editing with live preview, dark mode, KaTeX math, Mermaid diagrams, syntax highlighting, and export to HTML.
 
+**Voltura Markdown**
+(web: [`markdown.voltura.se`](https://markdown.voltura.se/)) -
+Portable Markdown reader and editor for Windows with side-by-side live preview, synchronized scrolling and HTML export.
+
 ### Apple Mac OS X
 
 **LitSquare Ink MD**
