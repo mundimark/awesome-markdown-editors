@@ -27,7 +27,7 @@ no matter if the basic usage is free or you only have ads or such.
 (web: [`md0.io`](https://md0.io)) - Free suite of online Markdown tools. Includes a live editor with split-pane preview, WYSIWYG editor, table editor, and a full set of converters (Markdown to HTML, PDF, DOCX, CSV, Excel), generators (table, README, TOC), and a formatter. No login required for any tool.
 
 **MD Convert**
-(web: [`mdconvert.co`](https://mdconvert.co/)) - Free Markdown editor with live preview. Export to Word (DOCX) with editable equations for supported LaTeX expressions, or save as PDF through your browser’s print dialog.
+(web: [`mdconvert.co`](https://mdconvert.co/)) - Free browser-based Markdown editor with live preview, syntax highlighting and LaTeX math. Insert local images, export to Word with editable equations for supported expressions, save as PDF via browser print, or batch-convert files to Word, HTML or plain text.
 
 
 ## Markdown CMS
