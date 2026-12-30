@@ -24,6 +24,11 @@ A simple yet powerful Markdown-based note-taking app with WYSIWYG editing and lo
 Read-only Markdown (pre)viewer with inline review comments, distributed as a single standalone HTML file (also runnable via `npx mdxg-redline`). Implements the MDXG Viewer profile: Word/Pages-style stacked virtual pages, page navigation and outline, in-document search, and left-hand WASD keyboard navigation. Renders Shiki syntax highlighting (~235 languages), Mermaid diagrams, KaTeX math, and GitHub Flavored Markdown footnotes, with smartphone support. Select any text range to leave a comment; comments export as structured JSON keyed by headingPath and sourceLine, so an LLM agent can apply each one back to the exact lines. The standalone/CLI build makes no network requests (CSP connect-src 'none'); an optional online edition at mkdn.review fetches Markdown from an allowlisted public raw URL via a `?url=` parameter. MIT licensed.
 
 
+**Songguo WeChat Markdown Formatter (松果公众号排版)**
+(web: [`songguo.lzkz.top/tools/wechat-formatter`](https://songguo.lzkz.top/tools/wechat-formatter), open source CLI & MCP @ github [`co-pine/songguo`](https://github.com/co-pine/songguo), npm: [`songguo`](https://www.npmjs.com/package/songguo)) -
+Free, zero-login browser-based Markdown editor and formatter built for WeChat Official Accounts (微信公众号), with local-only browser storage for drafts and images. Includes 14 curated themes with dark-mode-safe translucent styling, automatic paste cleanup from Feishu/Word/Notion, 25+ code highlighting themes, LaTeX math, Mermaid diagrams, external-link-to-footnote conversion, and live mobile/dark preview. Also ships an MIT-licensed offline CLI (`npx -y songguo format`) and stdio MCP server.
+
+
 
 ## Markdown Desktop Editors
 
