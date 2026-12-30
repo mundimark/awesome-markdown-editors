@@ -27,6 +27,12 @@ no matter if the basic usage is free or you only have ads or such.
 (web: [`md0.io`](https://md0.io)) - Free suite of online Markdown tools. Includes a live editor with split-pane preview, WYSIWYG editor, table editor, and a full set of converters (Markdown to HTML, PDF, DOCX, CSV, Excel), generators (table, README, TOC), and a formatter. No login required for any tool.
 
 
+**specgit**
+(web: [`specgit.com`](https://specgit.com),
+ open-source Obsidian plugin @ github: [`fnfirst/specgit-obsidian`](https://github.com/fnfirst/specgit-obsidian),
+ MCP @ github: [`fnfirst/specgit-mcp`](https://github.com/fnfirst/specgit-mcp)) - Collaborative visual Markdown web editor backed directly by GitHub, with weekly automatic browser updates and Zero Content Retention. Edit plain `.md` files, Obsidian Canvas boards, and Obsidian Bases live in a browser, inside Obsidian on desktop and phone via the free MIT plugin, or from connected agents in Claude, ChatGPT, and Cursor over remote OAuth 2.1 MCP. Every save writes a real Git commit preserving untouched blocks byte for byte, inline comments sync as GitHub pull request review threads, and publishing merges the pull request. Includes no-account browser playgrounds at [`specgit.com/try`](https://specgit.com/try) and a free plan for 1 active repository with unlimited collaborators.
+
+
 ## Markdown CMS
 
 
