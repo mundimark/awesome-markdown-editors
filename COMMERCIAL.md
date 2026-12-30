@@ -38,6 +38,9 @@ no matter if the basic usage is free or you only have ads or such.
 
 ### Apple Mac OS X
 
+**Folia for Mac**
+(web: [`foliapad.com`](https://www.foliapad.com/)) (one-time purchase, 3-day trial) - Edit local Markdown files as they render. Keep a PDF beside your draft or float a note above another app. Requires macOS 14 or later on Apple silicon.
+
 **PrettyMD**
 (web: [`prettymd.app`](https://prettymd.app)) ($19 one-time) - Simple, beautiful desktop app for reading and reviewing the Markdown your AI writes. Built for the `.md` files produced by AI tools like ChatGPT, Claude, and coding agents — clean typography, GitHub Flavored Markdown, and a calm reading view instead of raw text. One-time purchase, no subscription. Available for macOS (Apple Silicon) and Windows.
 
