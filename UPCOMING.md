@@ -52,6 +52,10 @@ Cross-platform native Markdown viewer and editor built with Tauri 2 (Rust + Reac
 (open source @ github [huiyu9144/Huiyu-MD](https://github.com/huiyu9144/Huiyu-MD)) -
 Minimal, lightning-fast Markdown reader for Windows & macOS. Built with Tauri 2.0 (Rust + React). Features dark/light themes with auto-persist, Ctrl+scroll zoom (25%-400%), KaTeX math formula rendering, code blocks with syntax highlighting and one-click copy, drag & drop file opening, auto file association, and a right-click context menu. Only ~5 MB, starts instantly (< 0.3s), zero white flash. macOS builds are code-signed and notarized by Apple.
 
+**Markblink**
+(Chrome Web Store: [`Markblink`](https://chromewebstore.google.com/detail/gedabfjogljejpplkeimpjnlmmdphkil), open source @ github [`cypher256/markblink`](https://github.com/cypher256/markblink)) -
+Chrome extension for reading local `.md` files, with a table of contents and a tree of the project's Markdown files. Renders GitHub Flavored Markdown, highlighted code, KaTeX math, and Mermaid diagrams, and updates the open page when the file is saved. No account and no tracking. MIT licensed.
+
 **Markra**
 (web: [`editor.markra.app`](https://editor.markra.app/), open source @ github [`murongg/markra`](https://github.com/murongg/markra)) -
 Local-first WYSIWYG Markdown editor for plain `.md` files with source mode, AI edit preview, multi-provider AI settings, and cross-platform Tauri desktop builds. AGPL-3.0 licensed.
