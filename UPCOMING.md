@@ -79,6 +79,10 @@ Fast native split-pane Markdown editor and reader for Windows and macOS, built i
 (open source @ github [`Omibranch/qnote`](https://github.com/Omibranch/qnote)) - 
 Minimal frameless notepad for Linux built with Tauri 2 (Rust + TypeScript). Features Markdown editing with live preview, real PDF export via Typst, OCR via Tesseract, automatic version history with snapshots, dark/light themes, and custom fonts. Available on AUR.
 
+[**Openza Reader**](https://openza.org/reader/) (FREE - Open Source)
+(open source @ github [`openza/reader`](https://github.com/openza/reader)) -
+A read-only Markdown reader with headings navigation, search, zoom and automatic reload. Available as .deb and .rpm.
+
 
 ### Microsoft Windows
 
@@ -95,6 +99,10 @@ Desktop Markdown editor for Windows with live preview and independently toggleab
 **Tinta**
 (web: [`tinta.cc`](https://tinta.cc), open source @ github [`oipoistar/tinta`](https://github.com/oipoistar/tinta)) -
 Fast, lightweight Markdown viewer and reader for Windows built with native C++ and Direct2D/DirectWrite for hardware-accelerated text rendering -- a single portable exe under 1 MB that cold-starts in ~200 ms, no Electron, no bundled browser, no installer. Designed as the double-click default for `.md` files: 10 themes (5 light, 5 dark incl. an OLED-friendly pure black), table of contents, folder browser, full-text search, rich tables, text selection, Ctrl+scroll zoom, drag & drop, and an edit mode with live preview. Installable via Scoop. MIT licensed.
+
+[**Openza Reader**](https://openza.org/reader/) (FREE - Open Source)
+(open source @ github [`openza/reader`](https://github.com/openza/reader)) -
+A read-only Markdown reader with headings navigation, search, zoom and automatic reload.
 
 
 ### Apple Mac OS X
