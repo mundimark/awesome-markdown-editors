@@ -132,6 +132,10 @@ Open-source local-first Markdown outliner for macOS. Knopo stores notes as ordin
 (web: [`openmarkdown.dev`](https://openmarkdown.dev)) -
 Fast, local-first Markdown editor for macOS, built with Rust and Tauri (not Electron). Plain `.md` files on disk — no account, no telemetry, no lock-in. Ships an MCP server so your coding agent can open a file and rewrite one section at a time in place, keeping your cursor and scroll put, so you and your agent write in the same file without stepping on each other. Universal binary, signed and notarized; free.
 
+**Markdown Editor**
+(web: [`markdown.chri5tian.com`](https://markdown.chri5tian.com/), open source @ github [`Chr15t1an/markdown-editor`](https://github.com/Chr15t1an/markdown-editor)) -
+Free, native macOS Markdown editor (Swift/AppKit, not Electron or a webview). Markdown renders inline as you type — one pane, no preview toggle, GitHub pipe tables included — and any folder you drop on it opens as a sidebar file tree of plain `.md` files. MIT licensed.
+
 
 ## Markdown Mobile Editors
 
