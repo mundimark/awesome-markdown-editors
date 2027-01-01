@@ -394,6 +394,10 @@ Portable, fully offline Markdown editor for Windows. No install, no internet, no
 
 ### Apple Mac OS X
 
+[**Leafspan**](https://moretea-lab.tech/leafspan/) (Freemium, native SwiftUI)
+
+Local-first native macOS, iPadOS, and iOS Markdown notes and PDF annotation workspace that stores notes directly as plain `.md` files in your own folder with zero database lock-in. Features live Markdown preview, side-by-side PDF reading with page backlinks, bi-directional links, and mind maps. Available on the [App Store](https://apps.apple.com/app/id6831932674).
+
 **LitSquare Ink MD**
 [Ink MD (LitSquare Ink MD)](https://ink.litsquare.com) - Native macOS Markdown editor (SwiftUI/AppKit, TextKit 2) with styled editing, workspace browsing, live preview (markdown-it + highlight.js + KaTeX), rich-text copy/export, themes, and an optional "Show Invisibles" overlay.
 
