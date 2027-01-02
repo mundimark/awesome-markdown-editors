@@ -58,3 +58,10 @@ Native macOS Markdown viewer and editor built with Tauri 2 (Rust + TypeScript). 
 (web: [`slatemd.app`](https://www.slatemd.app), download @ github [`SlateMD`](https://github.com/Slatemd-App/slate-releases)) - 
 Super clean, focused, native macOS Markdown editor. Think in markdown. Reason with AI. Start with a folder of markdown files. Over time, AI turns it into a knowledge base that thinks with you. Slate keeps the structure intact. So when you bring AI into the loop, it actually understands what you wrote. Not just the words, but the shape of your thinking.
 
+
+## Markdown Mobile Editors
+
+### Apple iOS/iPhone
+
+**Manuscript Writer**
+(web: [`manuscript.paretoarc.com`](https://manuscript.paretoarc.com), App Store: [`id6797911362`](https://apps.apple.com/app/id6797911362), format spec @ github: [`gsailing19/scriv-format-spec`](https://github.com/gsailing19/scriv-format-spec)) (free tier; $19.99 one-time or $2.99/mo) - Offline-first Markdown & long-form novel writing studio for iPhone and iPad with Scrivener 3 (`.scriv`) round-trip import/export, chapter binder & corkboard cards, private iCloud (CloudKit) sync, local version snapshots, and on-device Paperback PDF, EPUB 3 & RTF compile — plus a free browser-based [`.scriv` to Markdown converter](https://manuscript.paretoarc.com/tools/scriv-to-markdown/). Zero accounts, zero AI, zero telemetry.
