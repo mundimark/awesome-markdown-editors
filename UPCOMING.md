@@ -73,6 +73,10 @@ Local-first Markdown note-taking app built with Tauri 2 (Rust + Next.js). Organi
 Fast native split-pane Markdown editor and reader for Windows and macOS, built in Rust with egui. Features live preview, UTF-8 and UTF-16 decoding, drag-and-drop file opening, system font selection, and checksum-verified in-app updates. MIT licensed.
 
 
+**SH.MD**
+(web: [`chaoscodify.github.io/shmd-v2`](https://chaoscodify.github.io/shmd-v2/), open source @ github [`ChaosCodify/shmd-v2`](https://github.com/ChaosCodify/shmd-v2)) -
+A lean, offline Markdown editor for Windows and Linux built with Tauri 2 and no frontend dependencies. The whole interface is about 94 kB of HTML, CSS and JS. No framework, no CDN, no telemetry, and no network calls; files and sessions stay on your disk. MIT licensed.
+
 ### Linux
 
 **qnote** 
